@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tactical Naval Combat - Praktikum DOM ES6+</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="game-header">
+    <h1>TACTICAL NAVAL COMBAT</h1>
+    <p id="turn-indicator" class="status-badge">Giliran Anda: Klik Radar Musuh!</p>
+  </header>
+
+  <main class="arena-container">
+    <!-- Panel Kiri: Papan Armada Pemain -->
+    <section class="board-panel">
+      <div class="panel-top">
+        <h2>Armada Anda</h2>
+        <span>Sisa Unit: <strong id="player-hp">11</strong>/11</span>
+      </div>
+      <div id="board-player" class="ocean-grid" aria-label="Papan Armada Pemain"></div>
+    </section>
+
+    <!-- Panel Kanan: Papan Radar Bot -->
+    <section class="board-panel">
+      <div class="panel-top">
+        <h2>Radar Musuh (Bot AI)</h2>
+        <span>Sisa Unit: <strong id="bot-hp">11</strong>/11</span>
+      </div>
+      <div id="board-bot" class="ocean-grid" aria-label="Papan Radar Musuh"></div>
+    </section>
+  </main>
+
+  <!-- Panel Kontrol & Log Pertempuran -->
+  <section class="control-section">
+    <button id="btn-reset" class="btn-primary">Mulai Ulang Permainan</button>
+    <div class="log-wrapper">
+      <h3>Log Pertempuran Real-Time</h3>
+      <ul id="battle-log"></ul>
+    </div>
+  </section>
+
+  <!-- Custom Modal Hasil Pertandingan (Pengganti alert/confirm) -->
+  <div id="result-modal" class="modal-overlay hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <h2 id="modal-title">Pertempuran Selesai!</h2>
+      <p id="modal-message">Pesan hasil pertandingan.</p>
+      <button id="btn-play-again" class="btn-primary">Main Lagi</button>
+    </div>
+  </div>
+
+  <script src="js/game.js"></script>
+</body>
+</html>
