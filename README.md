@@ -12,7 +12,7 @@ Game pertempuran kapal laut 8×8 melawan Bot AI, dibuat dengan Vanilla JS.
 3. Hancurkan seluruh 11 petak kapal bot sebelum bot menghancurkan kapal Anda.
 
 ## Fitur Lab Challenge
-- (isi fitur yang Anda tambahkan)
+- **Bot AI Target Mode**: setelah tembakan bot mengenai kapal pemain (HIT), bot memprioritaskan petak bertetangga (atas, bawah, kiri, kanan) pada giliran berikutnya. Jika tidak ada target tersisa, bot kembali menembak secara acak
 
 ## Kredit Aset
 | File | Sumber (URL) |
