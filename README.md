@@ -15,9 +15,8 @@ Game pertempuran kapal laut 8×8 melawan Bot AI, dibuat dengan Vanilla JS.
 - (isi fitur yang Anda tambahkan)
 
 ## Kredit Aset
-| File | Sumber (URL) | Lisensi |
-|------|--------------|---------|
-| ship-player.png | (isi URL) | (CC0/dll) |
-| explosion.png | (isi URL) | (CC0/dll) |
-| splash.png | (isi URL) | (CC0/dll) |
-| ocean-bg.jpg (opsional) | (isi URL) | (CC0/dll) |
+| File | Sumber (URL) |
+|------|--------------|
+| ship-player.png | https://www.flaticon.com/free-icon/ship_2144811?term=pirate+ship&page=1&position=14&origin=search&related_id=2144811 | 
+| explosion.png | https://www.flaticon.com/free-icon/splash_4534924?term=splash&page=1&position=4&origin=search&related_id=4534924 | 
+| splash.png | https://www.flaticon.com/free-icon/blast_12695426?term=explosion&page=1&position=5&origin=search&related_id=12695426 | 
