@@ -1,0 +1,45 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: sans-serif; background: #0f172a; color: #f8fafc; padding: 20px; }
+.game-header { text-align: center; margin-bottom: 20px; }
+.status-badge { display: inline-block; background: #0284c7; padding: 6px 16px; border-radius: 20px; margin-top: 8px; font-weight: bold; }
+.arena-container { display: flex; flex-wrap: wrap; justify-content: center; gap: 32px; margin-bottom: 24px; }
+.board-panel { background: #1e293b; padding: 16px; border-radius: 12px; border: 1px solid #334155; }
+.panel-top { display: flex; justify-content: space-between; margin-bottom: 12px; }
+
+/* Matriks Lautan 8×8 */
+.ocean-grid {
+  display: grid;
+  grid-template-columns: repeat(8, 44px);
+  grid-template-rows: repeat(8, 44px);
+  gap: 4px;
+  background: #0c4a6e;
+  padding: 6px;
+  border-radius: 8px;
+}
+.cell {
+  background: #0284c7;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+  transition: background 0.2s;
+}
+#board-bot .cell:hover { background: #38bdf8; }
+.cell img { width: 82%; height: 82%; object-fit: contain; pointer-events: none; }
+.cell-hit { background: #dc2626 !important; }
+.cell-miss { background: #334155 !important; }
+
+/* Kontrol & Log */
+.control-section { max-width: 780px; margin: 0 auto; text-align: center; }
+.btn-primary { background: #10b981; color: #0f172a; border: none; padding: 10px 20px; border-radius: 8px; font-weight: bold; cursor: pointer; }
+.log-wrapper { background: #1e293b; margin-top: 16px; padding: 14px; border-radius: 10px; text-align: left; }
+#battle-log { list-style: none; max-height: 140px; overflow-y: auto; margin-top: 8px; font-size: 13px; }
+#battle-log li { padding: 4px 0; border-bottom: 1px solid #334155; }
+
+/* Custom Modal */
+.modal-overlay { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.78); display: flex; align-items: center; justify-content: center; z-index: 100; }
+.hidden { display: none !important; }
+.modal-card { background: #1e293b; padding: 28px; border-radius: 12px; text-align: center; max-width: 400px; border: 1px solid #38bdf8; }
+.modal-card p { margin: 12px 0 20px 0; color: #cbd5e1; }
